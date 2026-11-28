@@ -1,0 +1,11 @@
+{
+	"name": "kanoogi",
+	"owner": { "name": "Kanoogi" },
+	"plugins": [
+		{
+			"name": "kanoogi",
+			"source": "./plugins/kanoogi",
+			"description": "Publish your game to Kanoogi from Claude. Signs in with your Kanoogi account the first time."
+		}
+	]
+}

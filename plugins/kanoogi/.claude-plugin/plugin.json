@@ -1,0 +1,6 @@
+{
+	"name": "kanoogi",
+	"version": "1.0.0",
+	"description": "Publish your game to Kanoogi from Claude. Signs in with your Kanoogi account the first time.",
+	"homepage": "https://main.kanoogi.com/publishing/connect"
+}
